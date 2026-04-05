@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "MCP UI Agent",
+  "version": "3.0",
+  "permissions": ["scripting", "activeTab"],
+  "host_permissions": [
+    "http://127.0.0.1:5000/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
